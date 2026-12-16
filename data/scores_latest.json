@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "scores": [
   {
    "ip_id": "moo-deng",
    "momentum": 100,
    "stage": "breakout",
-   "growth_pct": 249.2,
-   "accel": 1.06,
+   "growth_pct": 240.6,
+   "accel": 1.0,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -32,41 +32,11 @@
    ]
   },
   {
-   "ip_id": "pesto-penguin",
-   "momentum": 98,
-   "stage": "emerging",
-   "growth_pct": 192.5,
-   "accel": 0.16,
-   "breadth": 1.0,
-   "rising_sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    625.0,
-    577.0,
-    651.0,
-    616.0,
-    546.0,
-    531.0,
-    602.0,
-    595.0,
-    1457.0,
-    812.0,
-    697.0,
-    2089.0
-   ]
-  },
-  {
    "ip_id": "snoopy",
-   "momentum": 96,
+   "momentum": 98,
    "stage": "breakout",
-   "growth_pct": 73.9,
-   "accel": 0.504,
+   "growth_pct": 74.2,
+   "accel": 0.506,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -92,11 +62,41 @@
    ]
   },
   {
+   "ip_id": "pesto-penguin",
+   "momentum": 96,
+   "stage": "emerging",
+   "growth_pct": 126.4,
+   "accel": -0.281,
+   "breadth": 1.0,
+   "rising_sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    625.0,
+    577.0,
+    651.0,
+    616.0,
+    546.0,
+    531.0,
+    602.0,
+    595.0,
+    1457.0,
+    812.0,
+    697.0,
+    2089.0
+   ]
+  },
+  {
    "ip_id": "squishmallows",
    "momentum": 94,
    "stage": "emerging",
-   "growth_pct": 37.6,
-   "accel": 0.497,
+   "growth_pct": 37.4,
+   "accel": 0.496,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -125,8 +125,8 @@
    "ip_id": "tamagotchi",
    "momentum": 92,
    "stage": "emerging",
-   "growth_pct": 32.4,
-   "accel": 0.374,
+   "growth_pct": 32.7,
+   "accel": 0.376,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -155,7 +155,7 @@
    "ip_id": "jellycat",
    "momentum": 90,
    "stage": "emerging",
-   "growth_pct": 40.6,
+   "growth_pct": 40.5,
    "accel": 0.248,
    "breadth": 1.0,
    "rising_sources": [
@@ -182,11 +182,40 @@
    ]
   },
   {
-   "ip_id": "sonny-angel",
+   "ip_id": "kirby",
    "momentum": 88,
    "stage": "emerging",
-   "growth_pct": 38.3,
-   "accel": 0.214,
+   "growth_pct": 68.1,
+   "accel": 0.516,
+   "breadth": 0.5,
+   "rising_sources": [
+    "trends"
+   ],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    3302.0,
+    2974.0,
+    3068.0,
+    2943.0,
+    2800.0,
+    2605.0,
+    4363.0,
+    2973.0,
+    2894.0,
+    2757.0,
+    3524.0,
+    3014.0
+   ]
+  },
+  {
+   "ip_id": "sonny-angel",
+   "momentum": 86,
+   "stage": "emerging",
+   "growth_pct": 35.9,
+   "accel": 0.184,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -212,40 +241,39 @@
    ]
   },
   {
-   "ip_id": "kirby",
-   "momentum": 86,
-   "stage": "emerging",
-   "growth_pct": 65.3,
-   "accel": 0.485,
-   "breadth": 0.5,
+   "ip_id": "garten-of-banban",
+   "momentum": 84,
+   "stage": "steady",
+   "growth_pct": 19.0,
+   "accel": 0.3,
+   "breadth": 1.0,
    "rising_sources": [
     "trends"
    ],
    "sources": [
-    "trends",
-    "wikipedia"
+    "trends"
    ],
    "spark": [
-    3302.0,
-    2974.0,
-    3068.0,
-    2943.0,
-    2800.0,
-    2605.0,
-    4363.0,
-    2973.0,
-    2894.0,
-    2757.0,
-    3524.0,
-    3014.0
+    31.0,
+    29.0,
+    27.0,
+    28.0,
+    28.0,
+    25.0,
+    23.0,
+    25.0,
+    28.0,
+    36.0,
+    30.0,
+    27.0
    ]
   },
   {
    "ip_id": "sonic",
-   "momentum": 84,
+   "momentum": 82,
    "stage": "emerging",
-   "growth_pct": 24.9,
-   "accel": 0.254,
+   "growth_pct": 24.1,
+   "accel": 0.211,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -271,39 +299,11 @@
    ]
   },
   {
-   "ip_id": "garten-of-banban",
-   "momentum": 82,
-   "stage": "steady",
-   "growth_pct": 20.8,
-   "accel": 0.313,
-   "breadth": 1.0,
-   "rising_sources": [
-    "trends"
-   ],
-   "sources": [
-    "trends"
-   ],
-   "spark": [
-    32.0,
-    28.0,
-    27.0,
-    29.0,
-    29.0,
-    24.0,
-    23.0,
-    26.0,
-    28.0,
-    36.0,
-    32.0,
-    28.0
-   ]
-  },
-  {
    "ip_id": "animal-crossing",
    "momentum": 80,
    "stage": "steady",
-   "growth_pct": 20.1,
-   "accel": 0.208,
+   "growth_pct": 18.6,
+   "accel": 0.151,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -332,8 +332,8 @@
    "ip_id": "hollow-knight",
    "momentum": 78,
    "stage": "mature",
-   "growth_pct": 13.6,
-   "accel": 0.222,
+   "growth_pct": 12.3,
+   "accel": 0.201,
    "breadth": 1.0,
    "rising_sources": [
     "trends",
@@ -362,8 +362,8 @@
    "ip_id": "smiski",
    "momentum": 76,
    "stage": "steady",
-   "growth_pct": 18.6,
-   "accel": 0.245,
+   "growth_pct": 18.3,
+   "accel": 0.241,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -391,8 +391,8 @@
    "ip_id": "furby",
    "momentum": 74,
    "stage": "steady",
-   "growth_pct": 19.2,
-   "accel": 0.128,
+   "growth_pct": 19.5,
+   "accel": 0.142,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -420,8 +420,8 @@
    "ip_id": "pusheen",
    "momentum": 72,
    "stage": "steady",
-   "growth_pct": 8.5,
-   "accel": 0.214,
+   "growth_pct": 8.0,
+   "accel": 0.208,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -449,8 +449,8 @@
    "ip_id": "moomin",
    "momentum": 70,
    "stage": "mature",
-   "growth_pct": 13.2,
-   "accel": 0.113,
+   "growth_pct": 13.4,
+   "accel": 0.118,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -478,8 +478,8 @@
    "ip_id": "skibidi-toilet",
    "momentum": 68,
    "stage": "steady",
-   "growth_pct": 5.7,
-   "accel": 0.136,
+   "growth_pct": 5.2,
+   "accel": 0.127,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -504,69 +504,11 @@
    ]
   },
   {
-   "ip_id": "bluey",
-   "momentum": 66,
-   "stage": "mature",
-   "growth_pct": 5.6,
-   "accel": 0.113,
-   "breadth": 0.5,
-   "rising_sources": [
-    "trends"
-   ],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    16923.0,
-    17206.0,
-    16215.0,
-    19147.0,
-    16166.0,
-    16322.0,
-    14224.0,
-    14622.0,
-    13952.0,
-    18678.0,
-    14966.0,
-    13867.0
-   ]
-  },
-  {
-   "ip_id": "gabbys-dollhouse",
-   "momentum": 64,
-   "stage": "mature",
-   "growth_pct": 6.6,
-   "accel": 0.007,
-   "breadth": 0.5,
-   "rising_sources": [
-    "trends"
-   ],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    10519.0,
-    6997.0,
-    6003.0,
-    5959.0,
-    6451.0,
-    7111.0,
-    6133.0,
-    13351.0,
-    7745.0,
-    7890.0,
-    5717.0,
-    9664.0
-   ]
-  },
-  {
    "ip_id": "balatro",
-   "momentum": 62,
+   "momentum": 66,
    "stage": "steady",
-   "growth_pct": 1.9,
-   "accel": 0.086,
+   "growth_pct": 2.2,
+   "accel": 0.089,
    "breadth": 0.5,
    "rising_sources": [
     "wikipedia"
@@ -592,10 +534,10 @@
   },
   {
    "ip_id": "my-little-pony",
-   "momentum": 60,
+   "momentum": 64,
    "stage": "steady",
    "growth_pct": 3.0,
-   "accel": 0.061,
+   "accel": 0.057,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -621,10 +563,10 @@
   },
   {
    "ip_id": "stitch",
-   "momentum": 58,
+   "momentum": 62,
    "stage": "mature",
-   "growth_pct": 2.0,
-   "accel": 0.05,
+   "growth_pct": 1.7,
+   "accel": 0.054,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -649,11 +591,69 @@
    ]
   },
   {
+   "ip_id": "gabbys-dollhouse",
+   "momentum": 60,
+   "stage": "mature",
+   "growth_pct": 4.9,
+   "accel": -0.016,
+   "breadth": 0.5,
+   "rising_sources": [
+    "trends"
+   ],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    10519.0,
+    6997.0,
+    6003.0,
+    5959.0,
+    6451.0,
+    7111.0,
+    6133.0,
+    13351.0,
+    7745.0,
+    7890.0,
+    5717.0,
+    9664.0
+   ]
+  },
+  {
+   "ip_id": "labubu",
+   "momentum": 58,
+   "stage": "steady",
+   "growth_pct": 0.7,
+   "accel": 0.037,
+   "breadth": 0.5,
+   "rising_sources": [
+    "trends"
+   ],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    6881.0,
+    5867.0,
+    5858.0,
+    5627.0,
+    5568.0,
+    7210.0,
+    5868.0,
+    5454.0,
+    4841.0,
+    6872.0,
+    5256.0,
+    5033.0
+   ]
+  },
+  {
    "ip_id": "spy-family",
    "momentum": 56,
    "stage": "mature",
    "growth_pct": 2.2,
-   "accel": -0.066,
+   "accel": -0.062,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -681,8 +681,8 @@
    "ip_id": "miffy",
    "momentum": 54,
    "stage": "steady",
-   "growth_pct": -1.5,
-   "accel": -0.087,
+   "growth_pct": -2.4,
+   "accel": -0.101,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -710,8 +710,8 @@
    "ip_id": "cinnamoroll",
    "momentum": 52,
    "stage": "steady",
-   "growth_pct": -5.3,
-   "accel": -0.084,
+   "growth_pct": -5.7,
+   "accel": -0.09,
    "breadth": 0.5,
    "rising_sources": [
     "trends"
@@ -739,8 +739,8 @@
    "ip_id": "digital-circus",
    "momentum": 50,
    "stage": "mature",
-   "growth_pct": 7.6,
-   "accel": 0.112,
+   "growth_pct": 8.8,
+   "accel": 0.136,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -763,11 +763,38 @@
    ]
   },
   {
-   "ip_id": "grogu",
+   "ip_id": "bluey",
    "momentum": 48,
+   "stage": "mature",
+   "growth_pct": 5.1,
+   "accel": 0.115,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    16923.0,
+    17206.0,
+    16215.0,
+    19147.0,
+    16166.0,
+    16322.0,
+    14224.0,
+    14622.0,
+    13952.0,
+    18678.0,
+    14966.0,
+    13867.0
+   ]
+  },
+  {
+   "ip_id": "grogu",
+   "momentum": 46,
    "stage": "steady",
-   "growth_pct": -8.1,
-   "accel": 0.348,
+   "growth_pct": -10.8,
+   "accel": 0.317,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -790,38 +817,11 @@
    ]
   },
   {
-   "ip_id": "labubu",
-   "momentum": 46,
-   "stage": "steady",
-   "growth_pct": -0.7,
-   "accel": 0.01,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    6881.0,
-    5867.0,
-    5858.0,
-    5627.0,
-    5568.0,
-    7210.0,
-    5868.0,
-    5454.0,
-    4841.0,
-    6872.0,
-    5256.0,
-    5033.0
-   ]
-  },
-  {
    "ip_id": "stardew-valley",
    "momentum": 44,
    "stage": "mature",
-   "growth_pct": 1.6,
-   "accel": -0.065,
+   "growth_pct": 1.9,
+   "accel": -0.054,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -847,8 +847,8 @@
    "ip_id": "chiikawa",
    "momentum": 42,
    "stage": "mature",
-   "growth_pct": -10.5,
-   "accel": 0.155,
+   "growth_pct": -11.0,
+   "accel": 0.145,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -871,38 +871,11 @@
    ]
   },
   {
-   "ip_id": "minecraft",
+   "ip_id": "pikachu",
    "momentum": 40,
    "stage": "mature",
-   "growth_pct": -7.7,
-   "accel": 0.074,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    44317.0,
-    48895.0,
-    40039.0,
-    40857.0,
-    39582.0,
-    38782.0,
-    36862.0,
-    38439.0,
-    52115.0,
-    33885.0,
-    35255.0,
-    31937.0
-   ]
-  },
-  {
-   "ip_id": "pikachu",
-   "momentum": 38,
-   "stage": "mature",
    "growth_pct": -1.4,
-   "accel": -0.052,
+   "accel": -0.05,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -925,11 +898,38 @@
    ]
   },
   {
+   "ip_id": "minecraft",
+   "momentum": 38,
+   "stage": "mature",
+   "growth_pct": -8.8,
+   "accel": 0.049,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    44317.0,
+    48895.0,
+    40039.0,
+    40857.0,
+    39582.0,
+    38782.0,
+    36862.0,
+    38439.0,
+    52115.0,
+    33885.0,
+    35255.0,
+    31937.0
+   ]
+  },
+  {
    "ip_id": "spongebob",
    "momentum": 36,
    "stage": "mature",
-   "growth_pct": -6.9,
-   "accel": -0.018,
+   "growth_pct": -6.7,
+   "accel": -0.017,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -955,8 +955,8 @@
    "ip_id": "dandadan",
    "momentum": 34,
    "stage": "mature",
-   "growth_pct": -1.5,
-   "accel": -0.146,
+   "growth_pct": -1.3,
+   "accel": -0.143,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -979,38 +979,11 @@
    ]
   },
   {
-   "ip_id": "jujutsu-kaisen",
+   "ip_id": "frieren",
    "momentum": 32,
    "stage": "mature",
-   "growth_pct": -9.1,
-   "accel": -0.026,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    25510.0,
-    25728.0,
-    23575.0,
-    23562.0,
-    22643.0,
-    25179.0,
-    23032.0,
-    22734.0,
-    21611.0,
-    19576.0,
-    20240.0,
-    21024.0
-   ]
-  },
-  {
-   "ip_id": "frieren",
-   "momentum": 30,
-   "stage": "mature",
-   "growth_pct": -9.0,
-   "accel": -0.044,
+   "growth_pct": -8.6,
+   "accel": -0.056,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1034,7 +1007,7 @@
   },
   {
    "ip_id": "totoro",
-   "momentum": 28,
+   "momentum": 30,
    "stage": "mature",
    "growth_pct": -8.5,
    "accel": -0.089,
@@ -1060,38 +1033,11 @@
    ]
   },
   {
-   "ip_id": "murder-drones",
-   "momentum": 26,
-   "stage": "steady",
-   "growth_pct": -10.5,
-   "accel": -0.055,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    4123.0,
-    3663.0,
-    3734.0,
-    3624.0,
-    3625.0,
-    4056.0,
-    3475.0,
-    3190.0,
-    3112.0,
-    2756.0,
-    2958.0,
-    3041.0
-   ]
-  },
-  {
    "ip_id": "chainsaw-man",
-   "momentum": 24,
+   "momentum": 28,
    "stage": "mature",
    "growth_pct": -8.5,
-   "accel": -0.105,
+   "accel": -0.101,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1114,11 +1060,65 @@
    ]
   },
   {
+   "ip_id": "jujutsu-kaisen",
+   "momentum": 26,
+   "stage": "mature",
+   "growth_pct": -11.0,
+   "accel": -0.057,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    25510.0,
+    25728.0,
+    23575.0,
+    23562.0,
+    22643.0,
+    25179.0,
+    23032.0,
+    22734.0,
+    21611.0,
+    19576.0,
+    20240.0,
+    21024.0
+   ]
+  },
+  {
+   "ip_id": "murder-drones",
+   "momentum": 24,
+   "stage": "steady",
+   "growth_pct": -10.8,
+   "accel": -0.067,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    4123.0,
+    3663.0,
+    3734.0,
+    3624.0,
+    3625.0,
+    4056.0,
+    3475.0,
+    3190.0,
+    3112.0,
+    2756.0,
+    2958.0,
+    3041.0
+   ]
+  },
+  {
    "ip_id": "kuromi",
    "momentum": 22,
    "stage": "steady",
-   "growth_pct": -9.6,
-   "accel": -0.109,
+   "growth_pct": -9.8,
+   "accel": -0.116,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1141,65 +1141,11 @@
    ]
   },
   {
-   "ip_id": "kpop-demon-hunters",
+   "ip_id": "hello-kitty",
    "momentum": 20,
    "stage": "mature",
-   "growth_pct": -8.3,
-   "accel": -0.233,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    37862.0,
-    36964.0,
-    34287.0,
-    34464.0,
-    37646.0,
-    43498.0,
-    37731.0,
-    38199.0,
-    34975.0,
-    38245.0,
-    31031.0,
-    27718.0
-   ]
-  },
-  {
-   "ip_id": "lethal-company",
-   "momentum": 18,
-   "stage": "steady",
-   "growth_pct": -11.6,
-   "accel": -0.18,
-   "breadth": 0.0,
-   "rising_sources": [],
-   "sources": [
-    "trends",
-    "wikipedia"
-   ],
-   "spark": [
-    1823.0,
-    1893.0,
-    1743.0,
-    1771.0,
-    1909.0,
-    1858.0,
-    1949.0,
-    1696.0,
-    1465.0,
-    1401.0,
-    1426.0,
-    1504.0
-   ]
-  },
-  {
-   "ip_id": "hello-kitty",
-   "momentum": 16,
-   "stage": "mature",
-   "growth_pct": -10.7,
-   "accel": -0.208,
+   "growth_pct": -10.0,
+   "accel": -0.194,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1222,11 +1168,65 @@
    ]
   },
   {
+   "ip_id": "lethal-company",
+   "momentum": 18,
+   "stage": "steady",
+   "growth_pct": -12.5,
+   "accel": -0.194,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    1823.0,
+    1893.0,
+    1743.0,
+    1771.0,
+    1909.0,
+    1858.0,
+    1949.0,
+    1696.0,
+    1465.0,
+    1401.0,
+    1426.0,
+    1504.0
+   ]
+  },
+  {
+   "ip_id": "kpop-demon-hunters",
+   "momentum": 16,
+   "stage": "mature",
+   "growth_pct": -9.8,
+   "accel": -0.279,
+   "breadth": 0.0,
+   "rising_sources": [],
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "spark": [
+    37862.0,
+    36964.0,
+    34287.0,
+    34464.0,
+    37646.0,
+    43498.0,
+    37731.0,
+    38199.0,
+    34975.0,
+    38245.0,
+    31031.0,
+    27718.0
+   ]
+  },
+  {
    "ip_id": "care-bears",
    "momentum": 14,
    "stage": "declining",
-   "growth_pct": -20.2,
-   "accel": -0.176,
+   "growth_pct": -20.8,
+   "accel": -0.181,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1252,8 +1252,8 @@
    "ip_id": "among-us",
    "momentum": 12,
    "stage": "mature",
-   "growth_pct": -17.1,
-   "accel": -0.255,
+   "growth_pct": -17.8,
+   "accel": -0.261,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1279,8 +1279,8 @@
    "ip_id": "poppy-playtime",
    "momentum": 10,
    "stage": "declining",
-   "growth_pct": -18.5,
-   "accel": -0.274,
+   "growth_pct": -19.2,
+   "accel": -0.291,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1306,8 +1306,8 @@
    "ip_id": "hazbin-hotel",
    "momentum": 8,
    "stage": "declining",
-   "growth_pct": -24.0,
-   "accel": -0.309,
+   "growth_pct": -25.9,
+   "accel": -0.345,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1333,8 +1333,8 @@
    "ip_id": "fnaf",
    "momentum": 6,
    "stage": "declining",
-   "growth_pct": -33.9,
-   "accel": -0.38,
+   "growth_pct": -34.7,
+   "accel": -0.42,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1360,8 +1360,8 @@
    "ip_id": "minions",
    "momentum": 4,
    "stage": "declining",
-   "growth_pct": -38.0,
-   "accel": -0.63,
+   "growth_pct": -38.7,
+   "accel": -0.652,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1387,8 +1387,8 @@
    "ip_id": "wednesday",
    "momentum": 2,
    "stage": "declining",
-   "growth_pct": -60.4,
-   "accel": -1.28,
+   "growth_pct": -59.2,
+   "accel": -1.247,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
@@ -1414,8 +1414,8 @@
    "ip_id": "helluva-boss",
    "momentum": 0,
    "stage": "declining",
-   "growth_pct": -63.5,
-   "accel": -1.545,
+   "growth_pct": -63.0,
+   "accel": -1.522,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
