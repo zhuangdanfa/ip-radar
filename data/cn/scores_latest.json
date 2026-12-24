@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "scores": [
   {
    "ip_id": "twinkle-twinkle",
@@ -17,23 +17,8 @@
    "spark": []
   },
   {
-   "ip_id": "jellycat",
-   "momentum": 98,
-   "stage": "emerging",
-   "growth_pct": 285.2,
-   "accel": 0.228,
-   "breadth": 1.0,
-   "rising_sources": [
-    "bilibili"
-   ],
-   "sources": [
-    "bilibili"
-   ],
-   "spark": []
-  },
-  {
    "ip_id": "ne-zha",
-   "momentum": 96,
+   "momentum": 98,
    "stage": "emerging",
    "growth_pct": 222.5,
    "accel": 0.087,
@@ -48,7 +33,7 @@
   },
   {
    "ip_id": "lotso",
-   "momentum": 93,
+   "momentum": 96,
    "stage": "breakout",
    "growth_pct": 113.4,
    "accel": 0.443,
@@ -63,9 +48,9 @@
   },
   {
    "ip_id": "crybaby",
-   "momentum": 91,
+   "momentum": 93,
    "stage": "emerging",
-   "growth_pct": 43.8,
+   "growth_pct": 44.4,
    "accel": 0.62,
    "breadth": 1.0,
    "rising_sources": [
@@ -78,10 +63,25 @@
   },
   {
    "ip_id": "cinnamoroll",
-   "momentum": 89,
+   "momentum": 91,
    "stage": "breakout",
    "growth_pct": 55.3,
    "accel": 0.477,
+   "breadth": 1.0,
+   "rising_sources": [
+    "bilibili"
+   ],
+   "sources": [
+    "bilibili"
+   ],
+   "spark": []
+  },
+  {
+   "ip_id": "jellycat",
+   "momentum": 89,
+   "stage": "emerging",
+   "growth_pct": 72.1,
+   "accel": 0.21,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -577,8 +577,8 @@
    "ip_id": "molly",
    "momentum": 11,
    "stage": "declining",
-   "growth_pct": -31.2,
-   "accel": -0.102,
+   "growth_pct": -26.9,
+   "accel": -0.069,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
