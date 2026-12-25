@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "scores": [
   {
    "ip_id": "twinkle-twinkle",
@@ -17,23 +17,8 @@
    "spark": []
   },
   {
-   "ip_id": "ne-zha",
-   "momentum": 98,
-   "stage": "emerging",
-   "growth_pct": 222.5,
-   "accel": 0.087,
-   "breadth": 1.0,
-   "rising_sources": [
-    "bilibili"
-   ],
-   "sources": [
-    "bilibili"
-   ],
-   "spark": []
-  },
-  {
    "ip_id": "lotso",
-   "momentum": 96,
+   "momentum": 98,
    "stage": "breakout",
    "growth_pct": 113.4,
    "accel": 0.443,
@@ -48,7 +33,7 @@
   },
   {
    "ip_id": "crybaby",
-   "momentum": 93,
+   "momentum": 96,
    "stage": "emerging",
    "growth_pct": 44.4,
    "accel": 0.62,
@@ -63,7 +48,7 @@
   },
   {
    "ip_id": "cinnamoroll",
-   "momentum": 91,
+   "momentum": 93,
    "stage": "breakout",
    "growth_pct": 55.3,
    "accel": 0.477,
@@ -78,10 +63,25 @@
   },
   {
    "ip_id": "jellycat",
+   "momentum": 91,
+   "stage": "emerging",
+   "growth_pct": 74.4,
+   "accel": 0.21,
+   "breadth": 1.0,
+   "rising_sources": [
+    "bilibili"
+   ],
+   "sources": [
+    "bilibili"
+   ],
+   "spark": []
+  },
+  {
+   "ip_id": "ne-zha",
    "momentum": 89,
    "stage": "emerging",
-   "growth_pct": 72.1,
-   "accel": 0.21,
+   "growth_pct": 60.0,
+   "accel": 0.01,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -365,7 +365,7 @@
    "ip_id": "dimoo",
    "momentum": 47,
    "stage": "steady",
-   "growth_pct": -9.1,
+   "growth_pct": -8.7,
    "accel": -0.399,
    "breadth": 1.0,
    "rising_sources": [
@@ -380,7 +380,7 @@
    "ip_id": "skullpanda",
    "momentum": 44,
    "stage": "declining",
-   "growth_pct": -24.6,
+   "growth_pct": -25.3,
    "accel": -0.227,
    "breadth": 1.0,
    "rising_sources": [
