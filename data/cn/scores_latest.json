@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "scores": [
   {
    "ip_id": "twinkle-twinkle",
@@ -20,8 +20,8 @@
    "ip_id": "lotso",
    "momentum": 98,
    "stage": "breakout",
-   "growth_pct": 124.6,
-   "accel": 0.492,
+   "growth_pct": 120.6,
+   "accel": 0.484,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -80,8 +80,8 @@
    "ip_id": "ne-zha",
    "momentum": 89,
    "stage": "emerging",
-   "growth_pct": 55.7,
-   "accel": -0.016,
+   "growth_pct": 54.3,
+   "accel": -0.025,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -575,8 +575,8 @@
    "ip_id": "dimoo",
    "momentum": 11,
    "stage": "declining",
-   "growth_pct": -25.8,
-   "accel": -0.442,
+   "growth_pct": -31.1,
+   "accel": -0.465,
    "breadth": 0.0,
    "rising_sources": [],
    "sources": [
