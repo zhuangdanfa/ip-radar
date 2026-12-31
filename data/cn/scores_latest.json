@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "scores": [
   {
    "ip_id": "twinkle-twinkle",
    "momentum": 100,
    "stage": "emerging",
-   "growth_pct": 300.4,
-   "accel": 0.48,
+   "growth_pct": 303.1,
+   "accel": 0.392,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -35,8 +35,8 @@
    "ip_id": "langlangshan",
    "momentum": 96,
    "stage": "emerging",
-   "growth_pct": 43.2,
-   "accel": 0.699,
+   "growth_pct": 45.9,
+   "accel": 0.718,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -358,11 +358,11 @@
    "spark": []
   },
   {
-   "ip_id": "skullpanda",
+   "ip_id": "lotso",
    "momentum": 47,
-   "stage": "declining",
-   "growth_pct": -25.0,
-   "accel": -0.227,
+   "stage": "mature",
+   "growth_pct": -17.9,
+   "accel": -0.307,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
@@ -373,11 +373,11 @@
    "spark": []
   },
   {
-   "ip_id": "lotso",
+   "ip_id": "skullpanda",
    "momentum": 44,
    "stage": "declining",
-   "growth_pct": -20.9,
-   "accel": -0.343,
+   "growth_pct": -25.0,
+   "accel": -0.227,
    "breadth": 1.0,
    "rising_sources": [
     "bilibili"
